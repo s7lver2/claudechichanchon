@@ -1,0 +1,7 @@
+{
+  "name": "claude-chingchangchong",
+  "description": "Plan-Execute orchestrator: Claude plans, DeepSeek executes, Claude reviews on failure. Cuts execution costs by routing bulk work through DeepSeek while keeping Claude for planning and escalation.",
+  "author": {
+    "name": "s7lver"
+  }
+}

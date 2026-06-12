@@ -1,0 +1,19 @@
+{
+  "name": "chingchangchong",
+  "interface": {
+    "displayName": "Claude Chingchangchong"
+  },
+  "plugins": [
+    {
+      "name": "claude-chingchangchong",
+      "source": {
+        "source": "local",
+        "path": "./plugins/claude-chingchangchong"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
